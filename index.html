@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Study Resources</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Student Study Resources</h1>
+    <p>Useful links and simple study habits for first-year students</p>
+    <button id="themeButton" type="button">Dark mode</button>
+  </header>
+
+  <nav>
+    <a href="#resources">Resources</a>
+    <a href="#tips">Study Tips</a>
+    <a href="#planner">Study Planner</a>
+    <a href="#exams">Exam Day</a>
+  </nav>
+
+  <main>
+    <section id="resources">
+      <h2>Free Resources</h2>
+      <div class="cards">
+        <article>
+          <h3>Web Development</h3>
+          <p>Guides and examples for HTML, CSS and JavaScript.</p>
+          <a href="https://developer.mozilla.org/">MDN Web Docs</a>
+        </article>
+        <article>
+          <h3>Mathematics</h3>
+          <p>Video lessons and practice questions on many topics.</p>
+          <a href="https://www.khanacademy.org/">Khan Academy</a>
+        </article>
+        <article>
+          <h3>Git</h3>
+          <p>The official documentation for Git commands.</p>
+          <a href="https://git-scm.com/doc">Git Documentation</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="tips">
+      <h2>Study Tips</h2>
+      <ul>
+        <li>Review your notes on the same day as the lecture.</li>
+        <li>Put your phone in another room while you study.</li>
+        <li>Test yourself instead of only reading again.</li>
+      </ul>
+      <button id="tipsButton" type="button" aria-expanded="false" aria-controls="moreTips">Show more tips</button>
+      <ul id="moreTips" hidden>
+        <li>Explain a topic to a friend to find what you do not know.</li>
+        <li>Start with the hardest subject while you have energy.</li>
+        <li>Sleep well, because rest helps you remember.</li>
+      </ul>
+    </section>
+
+    <section id="planner">
+      <h2>Study Planner</h2>
+      <p>Find out how many minutes to give each subject today.</p>
+      <label for="hours">Hours available</label>
+      <input id="hours" type="number" min="1" max="24" value="3">
+      <label for="subjects">Number of subjects</label>
+      <input id="subjects" type="number" min="1" value="4">
+      <button id="planButton" type="button">Plan my time</button>
+      <p id="planResult" aria-live="polite"></p>
+    </section>
+
+    <section id="exams">
+      <h2>Exam Day</h2>
+      <ol>
+        <li>Pack your student card, pens and calculator the night before.</li>
+        <li>Read every question before you start writing.</li>
+        <li>Keep the last ten minutes to check your answers.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>CS181L Lab 11 website project</p>
+  </footer>
+</body>
+</html>
